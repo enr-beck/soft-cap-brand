@@ -27,6 +27,8 @@ All files are in `logo/`, as SVG and PNG. "Light" and "dark" mean the background
 | Blue, button on the cap | `#4aa8ff` |
 | Green, button on the cap | `#4cc46a` |
 
+The buttons on the cap are arranged as on common controllers: yellow at the top, red on the right, green at the bottom, blue on the left.
+
 The lettering is based on the font [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL Open Font License) and converted to outlines.
 
 ## Intro
