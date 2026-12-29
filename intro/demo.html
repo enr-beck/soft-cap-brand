@@ -26,12 +26,17 @@
         color: #fff;
         cursor: pointer;
       }
+      a {
+        padding: 12px;
+        color: inherit;
+      }
     </style>
   </head>
   <body>
     <script src="./softcap-splash.js"></script>
     <p>Your game starts here</p>
     <button id="again">Play again</button>
+    <a href="../">Logo and instructions</a>
     <script>
       document.getElementById('again').onclick = () => {
         /* The games share this domain, so only the entry of the intro goes */
