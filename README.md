@@ -13,16 +13,19 @@ All files are in `logo/`, as SVG and PNG. "Light" and "dark" mean the background
 | `logo-light`, `logo-dark` | Mascot with the name: website, trailers, README |
 | `icon-light`, `icon-dark` | Mascot alone, transparent background |
 | `avatar` | Profile picture on itch.io, Steam and so on, also fits a round crop |
-| `favicon-32.png`, `apple-touch-icon.png` | Website |
+| `favicon.svg`, `favicon-32.png` | Website, simplified so that it stays readable when small |
+| `apple-touch-icon.png` | Website, for the home screen |
 
 | Colour | Value |
 |---|---|
 | Red, accent | `#f0563f` |
 | Yellow, background of the avatar | `#ffc83d` |
-| Dark blue, lettering | `#1d2440` |
+| Dark blue, cap and lettering | `#1d2440` |
 | Cream, lettering on dark | `#f4f1ea` |
 | Night blue, background of the intro | `#161b30` |
 | Dark blond, beard | `#b98645` |
+| Blue, button on the cap | `#4aa8ff` |
+| Green, button on the cap | `#4cc46a` |
 
 The lettering is based on the font [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL Open Font License) and converted to outlines.
 
