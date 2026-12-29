@@ -31,7 +31,7 @@ The lettering is based on the font [Fredoka](https://fonts.google.com/specimen/F
 
 ## Intro
 
-`intro/softcap-splash.js` plays the animated logo for about three seconds. Open `intro/demo.html` to see it. It needs no other files.
+`intro/softcap-splash.js` plays the animated logo for about three seconds. [Watch it in the browser](https://enr-beck.github.io/soft-cap-brand/intro/demo.html), or open `intro/demo.html` from a copy of this repository. It needs no other files.
 
 - It runs once per session and tab, not after every reload.
 - A click, tap, key or controller button skips it, without reaching the game.
