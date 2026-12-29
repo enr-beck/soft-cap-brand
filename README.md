@@ -24,6 +24,8 @@ All files are in `logo/`, as SVG and PNG. "Light" and "dark" mean the background
 | Cream, lettering on dark | `#f4f1ea` |
 | Night blue, background of the intro | `#161b30` |
 | Dark blond, beard | `#b98645` |
+| Blue, button on the cap | `#4aa8ff` |
+| Green, button on the cap | `#4cc46a` |
 
 The lettering is based on the font [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL Open Font License) and converted to outlines.
 
