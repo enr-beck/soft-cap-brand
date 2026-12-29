@@ -34,7 +34,9 @@
     <button id="again">Play again</button>
     <script>
       document.getElementById('again').onclick = () => {
-        sessionStorage.clear();
+        /* The games share this domain, so only the entry of the intro goes */
+        for (const key of Object.keys(sessionStorage))
+          if (key.startsWith('softcap-splash:' + location.pathname.replace(/[^/]*$/, ''))) sessionStorage.removeItem(key);
         location.reload();
       };
     </script>
