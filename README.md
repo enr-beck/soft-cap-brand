@@ -84,3 +84,4 @@ Change the original here first, look at it in `intro/demo.html`, then copy it to
 | [not-next-to-kevin](https://github.com/enr-beck/not-next-to-kevin) | `public/softcap-splash.js` |
 | [ministry-of-everything](https://github.com/enr-beck/ministry-of-everything) | `public/softcap-splash.js` |
 | [parzelle-17](https://github.com/enr-beck/parzelle-17) | `src/js/splash.js`, as part of the bundle and with German comments |
+| [forge-table](https://github.com/enr-beck/forge-table) | `apps/web/public/softcap-splash.js` |
