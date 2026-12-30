@@ -11,6 +11,7 @@ All files are in `logo/`, as SVG and PNG. "Light" and "dark" mean the background
 | File | For |
 |---|---|
 | `logo-light`, `logo-dark` | Mascot with the name: website, trailers, README |
+| `logo-sticker` | Mascot with the name on a cream area: directly on the graphics of a game and on medium tones, where the other two are hard to read |
 | `icon-light`, `icon-dark` | Mascot alone, transparent background |
 | `avatar` | Profile picture on itch.io, Steam and so on, also fits a round crop |
 | `favicon.svg`, `favicon-32.png` | Website, simplified so that it stays readable when small |
