@@ -2,20 +2,44 @@
 
 Logo and intro of Soft Cap Games. This repository holds the originals, every game has its own copy, so that it keeps working offline and without anything from outside.
 
-![Logo](logo/logo-light.png)
+![All variants of the logo, each on a background it is made for](logo/overview.png)
 
 ## Logo
 
-All files are in `logo/`, as SVG and PNG. "Light" and "dark" mean the background they are made for.
+All files are in `logo/`, as SVG and PNG. [See all variants in the browser](https://enr-beck.github.io/soft-cap-brand/logo/demo.html) and try them on any background colour, or open `logo/demo.html` from a copy of this repository.
 
 | File | For |
 |---|---|
-| `logo-light`, `logo-dark` | Mascot with the name: website, trailers, README |
-| `logo-sticker` | Mascot with the name on a cream area: directly on the graphics of a game and on medium tones, where the other two are hard to read |
-| `icon-light`, `icon-dark` | Mascot alone, transparent background |
+| `logo-light` | Mascot with the name, on plain and very light backgrounds: website, README |
+| `logo-dark` | The same on plain and dark backgrounds: website, trailers |
+| `logo-sticker` | The same on a cream area, for everything else: graphics of a game, bright colours, medium tones |
+| `icon-light` | Mascot alone, transparent background, for small places on plain and very light backgrounds |
+| `icon-dark` | The same with a cream outline, for small places on any other background |
 | `avatar` | Profile picture on itch.io, Steam and so on, also fits a round crop |
 | `favicon.svg`, `favicon-32.png` | Website, simplified so that it stays readable when small |
 | `apple-touch-icon.png` | Website, for the home screen |
+
+The red "Games" decides: where it does not stand out from the background, take the sticker. On white, the sticker looks like a grey patch, so `logo-light` is better there.
+
+### Showing the logo in a game
+
+1. Pick the variant for the place where it will stand, see the table below.
+2. Copy the SVG unchanged into the game, so that it also works offline.
+3. Show it at least 170 pixels wide, with "Soft Cap Games" as alternative text. Where there is less room, take the mascot alone.
+4. If players can choose colours or a dark mode, look at all of them. Either the variant changes with them, or the sticker stays for all.
+
+No game shows the logo on its start screen yet, only in the intro. These variants fit the start screens, checked in every style on 2026-12-30:
+
+| Game | Variant |
+|---|---|
+| cubicle-survivors | `logo-sticker` on desktop, for every floor and covering, `logo-light` on the clipboard on phones |
+| parzelle-17 | `logo-sticker` |
+| ministry-of-everything | `logo-sticker` for all colours |
+| not-next-to-kevin | dark: `logo-dark`, light: `logo-light`, but `logo-sticker` for the styles classic, collage and clay |
+| quadrant-reign | `logo-light` for the light themes, `logo-dark` for the dark ones |
+| forge-table | `logo-dark` |
+
+### Colours
 
 | Colour | Value |
 |---|---|
@@ -31,6 +55,10 @@ All files are in `logo/`, as SVG and PNG. "Light" and "dark" mean the background
 The buttons on the cap are arranged as on common controllers: yellow at the top, red on the right, green at the bottom, blue on the left.
 
 The lettering is based on the font [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL Open Font License) and converted to outlines.
+
+### Changing the logo
+
+After a change to a logo, look at `logo/demo.html` and renew `logo/overview.png`: it is a screenshot of the section "Which one when" there.
 
 ## Intro
 
