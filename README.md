@@ -28,16 +28,18 @@ The red "Games" decides: where it does not stand out from the background, take t
 3. Show it at least 170 pixels wide, with "Soft Cap Games" as alternative text. Where there is less room, take the mascot alone.
 4. If players can choose colours or a dark mode, look at all of them. Either the variant changes with them, or the sticker stays for all.
 
-No game shows the logo on its start screen yet, only in the intro. These variants fit the start screens, checked in every style on 2026-12-30:
+All games show the logo on their start screen. After a change to a logo, copy it to these places too:
 
-| Game | Variant |
-|---|---|
-| cubicle-survivors | `logo-sticker` on desktop, for every floor and covering, `logo-light` on the clipboard on phones |
-| parzelle-17 | `logo-sticker` |
-| ministry-of-everything | `logo-sticker` for all colours |
-| not-next-to-kevin | dark: `logo-dark`, light: `logo-light`, but `logo-sticker` for the styles classic, collage and clay |
-| quadrant-reign | `logo-light` for the light themes, `logo-dark` for the dark ones |
-| forge-table | `logo-dark` |
+| Game | Files | Variant |
+|---|---|---|
+| [cubicle-survivors](https://github.com/enr-beck/cubicle-survivors) | `public/logo/` | `logo-sticker` on the desk of large windows, `logo-light` on the clipboard of phones and small ones |
+| [parzelle-17](https://github.com/enr-beck/parzelle-17) | `public/logo/` | `logo-sticker` |
+| [ministry-of-everything](https://github.com/enr-beck/ministry-of-everything) | `public/logo/` | `logo-sticker` for all colours |
+| [not-next-to-kevin](https://github.com/enr-beck/not-next-to-kevin) | `src/logo/` | dark: `logo-dark`, light: `logo-light`, but `logo-sticker` for the light styles classic, collage and clay |
+| [quadrant-reign](https://github.com/enr-beck/quadrant-reign) | `apps/web/src/assets/` | `logo-light` for the light themes, `logo-dark` for the dark ones |
+| [forge-table](https://github.com/enr-beck/forge-table) | `apps/web/public/softcap-logo.svg` | `logo-dark` |
+
+cubicle-survivors and parzelle-17 hide it where the start screen has no room for it.
 
 ### Colours
 
